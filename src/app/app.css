@@ -1,0 +1,208 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Form Container */
+form {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+form:hover {
+  transform: translateY(-5px);
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 32px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h3 {
+  color: #34495e;
+  border-bottom: 3px solid #3498db;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* Form Groups */
+div {
+  margin-bottom: 18px;
+}
+
+/* Labels */
+label {
+  display: inline-block;
+  width: 150px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+  width: 320px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #fafafa;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0px 0px 8px rgba(52, 152, 219, 0.5);
+  transform: scale(1.02);
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Submit Button */
+button:nth-child(1) {
+  background-color: #27ae60;
+  color: white;
+}
+
+/* Reset Button */
+button:nth-child(2) {
+  background-color: #e74c3c;
+  color: white;
+}
+
+/* Show Data Button */
+button:nth-child(3) {
+  background-color: #3498db;
+  color: white;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* Divider */
+hr {
+  margin: 40px 0;
+  border: none;
+  height: 2px;
+  background: #ddd;
+}
+
+/* Table */
+table {
+  width: 95%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Table Header */
+table th {
+  background: #3498db;
+  color: white;
+  padding: 14px;
+  text-align: center;
+  font-size: 15px;
+}
+
+/* Table Data */
+table td {
+  padding: 12px;
+  text-align: center;
+}
+
+/* Alternate Rows */
+table tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+/* Hover Row */
+table tr:hover {
+  background-color: #d6eaff;
+}
+
+/* Delete Button in Table */
+table button {
+  background-color: #e74c3c;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+table button:hover {
+  background-color: #c0392b;
+}
+
+/* Section Card Style */
+.section {
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border-left: 5px solid #3498db;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+  form {
+    padding: 20px;
+  }
+
+  label {
+    display: block;
+    width: 100%;
+    margin-bottom: 6px;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  table {
+    width: 100%;
+    font-size: 13px;
+  }
+}
